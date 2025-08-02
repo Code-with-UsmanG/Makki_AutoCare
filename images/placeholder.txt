@@ -1,0 +1,6 @@
+Please replace these placeholder images with actual images:
+
+1. logo.png - App logo (already copied from assets/images/makkisl.png)
+2. hero-image.png - Screenshot or mockup of the app for hero section
+3. app-screens.png - Multiple screenshots of the app for about section
+4. google-play.png - Google Play Store badge
